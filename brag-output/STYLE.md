@@ -2,7 +2,9 @@
 
 Use this for every new product video. The working source is in `film-source.tar.gz`.
 
-- **Frame:** 16:9, 1920x1080, 60 fps, about 30 s, original music at 104 BPM. Every cut, tap and word lands on the beat grid.
+- **Frame:** 16:9, 1920x1080, 60 fps, about 50 s. Big moments land on the music's beat.
+- **Pacing:** people must be able to read everything. Moves are quick, then the line holds still: at least 1 s for two or three words, 2 to 4 s for a product screen. `warp.js` sets this.
+- **Music:** a professionally produced track, never a synthesised one. Credit the composer on the last screen and in the post. Use recorded clicks, key presses and soft hits, quieter than the music.
 - **Ground:** near-black `#1b1c1f` with one soft light-blue glow that moves and reshapes between scenes, plus fine grain.
 - **Type:** Inter Display. Light weight for the set-up words, heavy blue gradient for the key word. Words arrive one at a time out of blur, and the camera slides along the sentence.
 - **Product:** always real screens recorded from the running app with sample data. Never redrawn, never recoloured.

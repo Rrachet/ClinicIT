@@ -3,3 +3,5 @@ Too much waiting. Too much queueing. Too much guessing.
 ClinicIT runs the clinic day without a reception desk: patients scan, check in on their phone, see their place live, and get told which room to go to. No app, no account.
 
 clinicit.vercel.app
+
+Music: "Happy Beats / Business Moves Vol. 12" by Sascha Ende, ende.app, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), shortened.
