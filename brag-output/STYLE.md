@@ -21,3 +21,9 @@ Use this for every new product video. The working source is in `film-source.tar.
 7. Three quick phrases, then logo, one-line promise and web address
 
 Keep "Real app screens, sample data" at the bottom, and only make claims the product's README supports.
+
+## Vertical version (9:16, 1080x1920)
+
+- Same timing and soundtrack as the wide film; only the layout changes. Never crop the wide film.
+- Stack headlines on two or three lines, centred, with the product screen below them.
+- Record desktop screens again in the app's own narrow layout, so the text stays readable on a phone.
